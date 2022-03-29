@@ -68,7 +68,7 @@ In order to verify that everything’s working properly, you should store at lea
 sudo bash -c "echo FTP TESTING > /home/ftpuser/FTP-TEST"
 ```
 
-#### Connect to FTP server via command line
+## Connect to FTP server via command line
 
 ```
 sudo apt install ftp
