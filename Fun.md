@@ -1,4 +1,8 @@
-Source: https://www.digitalocean.com/community/tutorials/top-10-linux-easter-eggs
+Source: 
+- https://www.digitalocean.com/community/tutorials/top-10-linux-easter-eggs
+- https://xkcd.com/
+- https://hamster.dance/hamsterdance/
+- https://kittenwar.com
 
 # ASCII Art Star Wars Through Telnet
 
