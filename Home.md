@@ -8,7 +8,7 @@ Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Fun
 
 Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/FTP
 
-## Windows OS
+## Windows OS Set-up
 
 Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Windows-OS-Set-up
 
