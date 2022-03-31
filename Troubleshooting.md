@@ -1,20 +1,48 @@
 # Networks
 
-## Reasons
+## Reasons for Network Problems
 
 - Cable
 - NIC Driver
 - IP Configuration
 - Program Settings
 
-## ISO/OSI Model
+## Useful Tools
 
-Nr | Layer
----|------
-7 | Application
-6 | Presentation
-5 | Session
-4 | Transport
-3 | Network
-2 | Data Link
-1 | Physical
+- https://ping.eu/
+
+## Check List
+
+1. ping
+2. Link
+3. Cable
+4. IP
+5. Firewall
+6. DNS
+7. Application
+
+## Windows
+
+### NIC Configurations
+
+```
+ipconfig /all
+```
+
+### Display ARP Cache
+
+```
+arp -a
+```
+
+### Renew DHCP Lease
+
+Reset IP configuration:
+```
+ipconfig /release
+```
+
+Log in to DHCP server:
+```
+ipconfig /renew
+```
