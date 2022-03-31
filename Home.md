@@ -1,5 +1,9 @@
 # Welcome to the programming-cookbook wiki!
 
+Sources:
+
+- Schemberg, Axel, Martin Linten, and Kai Surendorf. PC-Netzwerke: das umfassende Handbuch. Rheinwerk Verlag, 2018.
+
 ## Fun
 
 Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Fun
