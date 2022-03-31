@@ -19,3 +19,7 @@ Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Windows-OS-Setu
 ## Search Engine
 
 Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Search-Engine
+
+## Troubleshooting
+
+Link: https://github.com/kevinnguyen20/programming-cookbook/wiki/Troubleshooting
