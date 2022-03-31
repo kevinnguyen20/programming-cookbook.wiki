@@ -10,6 +10,7 @@
 ## ISO/OSI Model
 
 Nr | Layer
+---|------
 7 | Application
 6 | Presentation
 5 | Session
