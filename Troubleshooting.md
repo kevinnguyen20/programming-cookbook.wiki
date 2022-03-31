@@ -42,7 +42,7 @@ Reset IP configuration:
 ipconfig /release
 ```
 
-Log in to DHCP server:
+Log on to the DHCP server again:
 ```
 ipconfig /renew
 ```
