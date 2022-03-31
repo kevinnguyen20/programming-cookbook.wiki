@@ -9,3 +9,5 @@
 # Windows Defender
 
 - Adaware: https://www.adaware.com/
+
+# Windows on Different Networks
