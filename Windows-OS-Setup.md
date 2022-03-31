@@ -10,4 +10,6 @@
 
 - Adaware: https://www.adaware.com/
 
-# Windows on Different Networks
+# Windows across Different Networks
+
+- Net Profiles: https://github.com/netprofilesmod/netprofilesmod
