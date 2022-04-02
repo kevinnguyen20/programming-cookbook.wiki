@@ -35,15 +35,13 @@ ipconfig /all
 arp -a
 ```
 
-### Renew DHCP Lease
-
-Reset IP configuration:
+### Reset IP configuration:
 ```
 ipconfig /release
 ```
 *Note*: Don't apply this command on a remote station. It won't be reachable as it has no IP configuration!
 
-Log on to the DHCP server again:
+### Renew DHCP Lease
 ```
 ipconfig /renew
 ```
