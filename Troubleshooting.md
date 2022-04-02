@@ -36,4 +36,6 @@
 
 ### Linux
 
-- `ethtool`:
+- `ethtool`
+- `ifconfig`
+- `ping`
