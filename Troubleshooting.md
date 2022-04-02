@@ -22,6 +22,7 @@
 - https://ping.eu/
 
 ### Windows
+
 - Windows 10 Support Solutions: https://docs.microsoft.com/en-us/windows/client-management/windows-10-support-solutions
 - `ipconfig`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig
 - `arp`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/arp
@@ -32,3 +33,7 @@
 - `systeminfo`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo
 - Link Layer Topology Discovery (LLTD): https://docs.microsoft.com/en-us/previous-versions/windows/desktop/qos/link-layer-topology-discovery-protocol
 - `resmon` (Resource Monitor): https://docs.microsoft.com/en-us/previous-versions/windows/desktop/mscs/resource-monitor
+
+### Linux
+
+- `ethtool`:
