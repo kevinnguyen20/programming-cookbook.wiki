@@ -29,3 +29,4 @@
 - `route`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008
 - `nbstat`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nbtstat
 - `systeminfo`: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo
+- Link Layer Topology Discovery (LLTD): https://docs.microsoft.com/en-us/previous-versions/windows/desktop/qos/link-layer-topology-discovery-protocol
