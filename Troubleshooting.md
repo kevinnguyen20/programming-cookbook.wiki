@@ -42,3 +42,6 @@
 - `bing`
 - `traceroute`
 - `route`
+- `tracepath`
+- `netstat`
+- `nmap`
