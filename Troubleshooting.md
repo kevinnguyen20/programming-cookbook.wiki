@@ -39,3 +39,6 @@
 - `ethtool`
 - `ifconfig`
 - `ping`
+- `bing`
+- `traceroute`
+- `route`
