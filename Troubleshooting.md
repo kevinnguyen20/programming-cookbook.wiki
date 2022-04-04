@@ -40,15 +40,15 @@
 
 #### Linux
 
-- `ethtool`
-- `ifconfig`
-- `ping`
-- `bing`
-- `traceroute`
-- `route`
-- `tracepath`
-- `netstat`
-- `nmap`
+- `ethtool`: query or control network driver and hardware settings
+- `ifconfig`: configure a network interface
+- `ping`: send ICMP ECHO_REQUEST to network hosts
+- `bing`: compute point to point throughput using two sizes of ICMP ECHO_REQUEST packets to pairs of remote hosts
+- `traceroute`: print the route packets trace to network host
+- `route`: show / manipulate the IP routing table
+- `tracepath`: trace path to a network host discovering MTU along this path
+- `netstat`: print network connections, routing tables, interface statistics, masquerade connections, and multi‐cast memberships
+- `nmap`: Network exploration tool and security / port scanner
 
 ### Additional Tools
 
