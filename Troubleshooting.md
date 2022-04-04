@@ -56,10 +56,6 @@
 
 - Tutorial: https://www.youtube.com/watch?v=OU-A2EmVrKQ&list=PLW8bTPfXNGdC5Co0VnBK1yVzAwSSphzpJ
 
-#### tcpdump
-
-- `man tcpdump` or https://www.tcpdump.org/manpages/tcpdump.1.html
-
 #### Windows
 
 - CurrPorts: https://www.nirsoft.net/utils/cports.html
@@ -72,5 +68,6 @@
 
 #### Linux
 
+- `tcpdump`: dump traffic on a network
 - `xosview`: X based system monitor
 - `IPTraf`: Interactive Colorful IP LAN Monitor
