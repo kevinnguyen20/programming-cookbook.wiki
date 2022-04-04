@@ -59,3 +59,18 @@
 #### tcpdump
 
 - `man tcpdump` or https://www.tcpdump.org/manpages/tcpdump.1.html
+
+#### Windows
+
+- CurrPorts: https://www.nirsoft.net/utils/cports.html
+- inSSIDer: https://www.metageek.com/inssider/
+- Tftpd64: https://pjo2.github.io/tftpd64/
+- SlimFTPd: http://www.whitsoftdev.com/slimftpd/
+- WS_FTP: https://www.ipswitch.com/ftp-client
+- FileZilla and FileZilla-Server: https://filezilla-project.org/
+- Microsoft Network Monitor: https://www.microsoft.com/en-us/download/details.aspx?id=4865
+
+#### Linux
+
+- `xosview`: X based system monitor
+- `IPTraf`: Interactive Colorful IP LAN Monitor
