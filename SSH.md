@@ -9,3 +9,7 @@
 # Session Key
 
 - https://www.ssh.com/academy/ssh/session-key
+
+# How to Generate SSH Keys on PuTTY
+
+- https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
