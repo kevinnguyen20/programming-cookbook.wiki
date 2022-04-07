@@ -2,7 +2,7 @@
 
 - https://www.jscape.com/blog/ssh-key-fingerprint
 
-# Configure SSH key based secure authentication
+# Configure SSH Key Based Secure Authentication
 
 - https://www.ssh.com/academy/ssh/key
 
