@@ -6,6 +6,10 @@
 
 - https://en.wikipedia.org/wiki/IEEE_802.11
 
+# Wi-Fi Alliance
+
+- https://www.wi-fi.org/
+
 # Frame Bursting in Computer Network
 
 - https://www.tutorialspoint.com/frame-bursting-in-computer-network
