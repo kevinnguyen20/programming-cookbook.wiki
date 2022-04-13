@@ -13,4 +13,4 @@
 # Tools
 
 - Connection Management: http://mwconn.net/
-- LTE Speed Test: https://www.lte-anbieter.info/test/lte-speedtest.php
+- LTE Speed Test: https://www.lte-anbieter.info/
