@@ -25,3 +25,13 @@
 # What is channel bonding and how to enable it
 
 - https://windowsreport.com/channel-bonding/
+
+# Hotspot
+
+## FON
+
+- https://fon.com/
+
+## Freifunk
+
+- https://freifunk.net/
