@@ -5,3 +5,7 @@
 # Network Coverage (Germany)
 
 - https://www.umts-netzabdeckung.de/
+
+# Tools
+
+- Connection Management: http://mwconn.net/
