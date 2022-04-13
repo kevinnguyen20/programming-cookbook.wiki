@@ -10,19 +10,21 @@
 
 - https://www.wi-fi.org/
 
-# Frame Bursting in Computer Network
+# Acceleration Techniques
+
+## Frame Bursting in Computer Network
 
 - https://www.tutorialspoint.com/frame-bursting-in-computer-network
 
-# Packet Aggregation
+## Packet Aggregation
 
 - https://handwiki.org/wiki/Packet_aggregation
 
-# Spatial Multiplexing
+## Spatial Multiplexing
 
 - https://en.wikipedia.org/wiki/Spatial_multiplexing
 
-# What is channel bonding and how to enable it
+## What is channel bonding and how to enable it
 
 - https://windowsreport.com/channel-bonding/
 
