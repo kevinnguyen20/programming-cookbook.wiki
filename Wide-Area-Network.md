@@ -5,3 +5,7 @@
 # Data Over Cable Service Interface Specification (DOCSIS)
 
 - https://en.wikipedia.org/wiki/DOCSIS
+
+# Digital Subscriber Line
+
+- https://en.wikipedia.org/wiki/Digital_subscriber_line
