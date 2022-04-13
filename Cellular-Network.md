@@ -2,6 +2,6 @@
 
 - https://bigfun.tripod.co.uk/
 
-# Network Coverage
+# Network Coverage (Germany)
 
 - https://www.umts-netzabdeckung.de/
