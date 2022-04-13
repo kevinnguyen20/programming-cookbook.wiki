@@ -11,3 +11,7 @@
 
 - https://en.wikipedia.org/wiki/Digital_subscriber_line
 - https://www.broadband-forum.org/
+
+## Broadband Speed Tweak
+
+- https://www.speedguide.net/
