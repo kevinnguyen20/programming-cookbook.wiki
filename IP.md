@@ -5,6 +5,8 @@
 
 # IP Multicast
 
+- https://en.wikipedia.org/wiki/IP_multicast
+
 ## PIM
 
 ### Multicast Distribution Tree
