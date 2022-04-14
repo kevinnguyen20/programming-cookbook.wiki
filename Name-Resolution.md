@@ -8,8 +8,7 @@ C:\Windows\System32\drivers\etc
 
 or
 
-```
-\etc
+/etc
 ```
 
 # Root Zone Database
