@@ -10,3 +10,11 @@
 ### Multicast Distribution Tree
 
 - https://www.ccexpert.us/firewall-config/pim-building-a-multicast-distribution-tree.html
+
+### Distribution Trees
+
+- https://www.ccexpert.us/switching/distribution-trees.html
+
+#### Shared Distribution Trees
+
+- https://www.ccexpert.us/cisco-internetworks-2/shared-distribution-trees.html
