@@ -15,3 +15,7 @@ or
 # Root Zone Database
 
 - https://www.iana.org/domains/root/db
+
+# Uncensored DNS Server
+
+- https://digitalcourage.de/support/zensurfreier-dns-server
