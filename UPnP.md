@@ -1,0 +1,2 @@
+- Open Connectivity Foundation: https://openconnectivity.org/
+- µTorrent: https://www.utorrent.com/
