@@ -8,4 +8,4 @@
 
 # Errors
 
-- (Solve WslRegisterDistribution failed with error: 0x800701bc)[https://www.how2shout.com/how-to/solve-wslregisterdistribution-failed-with-error-0x800701bc.html]
+- [Solve WslRegisterDistribution failed with error: 0x800701bc](https://www.how2shout.com/how-to/solve-wslregisterdistribution-failed-with-error-0x800701bc.html)
