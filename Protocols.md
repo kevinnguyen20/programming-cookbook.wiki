@@ -15,3 +15,4 @@
 
 - IPv6 notation: https://networklessons.com/ipv6/how-to-find-ipv6-prefix
 - Extended Unique Identifier (EUI), as per RFC2373, allows a host to assign iteslf a unique 64-Bit IP Version 6 interface identifier (EUI-64): https://community.cisco.com/t5/networking-knowledge-base/understanding-ipv6-eui-64-bit-address/ta-p/3116953
+- The Neighbor Discovery Protocol (NDP) uses Duplicate Address Detection (DAD, a technique used for Stateless Address Autoconfiguration (SLAAC)) to check whether an address in already in use.
