@@ -13,6 +13,16 @@
 
 ## IPv6
 
-- IPv6 notation: https://networklessons.com/ipv6/how-to-find-ipv6-prefix
-- Extended Unique Identifier (EUI), as per RFC2373, allows a host to assign iteslf a unique 64-Bit IP Version 6 interface identifier (EUI-64): https://community.cisco.com/t5/networking-knowledge-base/understanding-ipv6-eui-64-bit-address/ta-p/3116953
-- The Neighbor Discovery Protocol (NDP) uses Duplicate Address Detection (DAD, a technique used for Stateless Address Autoconfiguration (SLAAC)) to check whether an address in already in use.
+- Shortening IPv6 addresses: https://networklessons.com/ipv6/shortening-ipv6-addresses
+
+The 64-bit interface identifier is automatically established randomly, obtained from a DHCPv6 server, or assigned manually. Extended Unique Identifier (EUI), as per RFC2373, allows a host to assign itself a unique 64-bit IP Version 6 interface identifier (this method is now not recommended for privacy reasons). This problem was resolved by issuing an update to the SLAAC protocol called “Privacy Extensions for Stateless Address Autoconfiguration in IPv6”, which is codified in [RFC 4941](https://datatracker.ietf.org/doc/html/rfc4941). Basically, your computer’s Ethernet interface no longer uses its MAC to fill in the last 48 of its IPv6 address. Instead it picks a series of bits randomly, and fills in the last 48 bits with the random bits. 
+
+The Neighbor Discovery Protocol (NDP) uses Duplicate Address Detection (DAD, a technique used for Stateless Address Autoconfiguration (SLAAC)) to check whether an address in already in use.
+
+**Note**: It is recommended to turn off IPv6 in the router's settings as long as no firewall exists.
+
+### Sources
+
+- https://en.wikipedia.org/wiki/IPv6_address
+- https://community.cisco.com/t5/networking-knowledge-base/understanding-ipv6-eui-64-bit-address/ta-p/3116953
+- https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/
